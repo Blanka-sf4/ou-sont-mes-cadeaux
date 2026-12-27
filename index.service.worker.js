@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798351815|2988966';
+const CACHE_VERSION = '1798357792|5136591';
 /** @type {string} */
 const CACHE_PREFIX = 'Où sont mes cade-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
